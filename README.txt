@@ -12,7 +12,7 @@ On the web too, only those who have the password can read the notes. Everyone ca
 
 WHAT IS IN IT
 index.html   the page to open
-app/         the script and the style sheet of the site, and their licenses (LICENSES.txt; not locked: nothing of the notes is in them)
+app/         the script, the style sheet and the font of the site, and their licenses (LICENSES.txt; not locked: nothing of the notes is in them)
 data/        the notes, the pictures and other files, and what the search looks through, all locked
 
 Not locked: how many files there are, how large they are, and when the site was built. The names and the text of the notes, the folders and the files are locked.
