@@ -16,6 +16,6 @@ app/         the script, the style sheet and the font of the site, and their lic
 app/pdf*     what makes a PDF of a note, in the browser, when the reader presses the button for it. The PDF is not locked.
 data/        the notes, the pictures and other files, and what the search looks through, all locked
 
-Not locked: how many files there are, how large they are, and when the site was built. The names and the text of the notes, the folders and the files are locked.
+Not locked: how many files there are, how large they are, and the version of the plugin. The names and the text of the notes, the folders and the files are locked.
 
 Built from an Obsidian vault with the plugin vault-to-site. It shows the notes as they were when it was built.

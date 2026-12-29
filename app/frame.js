@@ -1,1 +1,1 @@
-"use strict";(()=>{var o=document.querySelector('script[type="application/json"]')?.textContent??null,t=window.location.protocol==="file:"?"*":window.location.origin;window.parent.postMessage({vaultToSite:o},t);})();
+"use strict";(()=>{var o=()=>window.location.protocol==="file:"?"*":window.location.origin;var t=document.querySelector('script[type="application/json"]')?.textContent??null;window.parent.postMessage({vaultToSite:t},o());})();
